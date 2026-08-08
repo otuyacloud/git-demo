@@ -1,1 +1,2 @@
 Welcome to Devops Cohort 1
+This is wonderful opportunity to become Devops Profficient
